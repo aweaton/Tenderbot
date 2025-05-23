@@ -4,7 +4,7 @@ __pycache__/
 *$py.class
 
 # Virtual env or environment files
-.env/
+.env
 venv/
 env/
 
