@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual env or environment files
+.env/
+venv/
+env/
+
+# IDE/editor settings
+.vs/
+.vscode/
+.idea/
+
+# SQLite database (if you don’t want to check in your data)
+*.db
